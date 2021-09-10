@@ -10,6 +10,8 @@ El juego deberá ejecutarse en una lógica de cliente-servidor por medio de un S
 
 Se deberán implementar diferentes tipos de bloques que otorguen distintas cantidades de puntos al ser destruidos por las bolas del jugador. El juego se gana cuando ya no queden bloques por destruir, y se pierde cuando el jugador pierda todas las bolas. 
 
+Se hará uso de una página de Jira para realizar las gestiones del proyecto. [LINK A JIRA](https://proyecto1datos2.atlassian.net/jira/software/projects/P1D/boards/1)
+
 
 ***
 ### _Diagrama de clases_:

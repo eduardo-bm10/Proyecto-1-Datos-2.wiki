@@ -14,3 +14,16 @@ Se deberán implementar diferentes tipos de bloques que otorguen distintas canti
 ***
 ### _Diagrama de clases_:
 
+
+***
+
+
+### _Estructuras de datos desarrolladas_:
+
+
+***
+### _Algoritmos desarrollados_:
+
+
+***
+### _Problemas encontrados_:
